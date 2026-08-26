@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Moon over a quiet blue landscape">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b253a"/><stop offset="1" stop-color="#365b6b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="16"/></filter></defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/><circle cx="1120" cy="270" r="128" fill="#f1e4b5" filter="url(#glow)" opacity=".55"/><circle cx="1120" cy="270" r="102" fill="#f8edc9"/>
+  <path d="M0 625 Q160 510 325 595 T650 555 T970 620 T1290 525 T1600 580 V1000H0Z" fill="#173d50"/><path d="M0 730 Q230 640 480 724 T810 660 T1150 752 T1600 675 V1000H0Z" fill="#102d3b"/>
+  <path d="M0 825 Q230 748 460 826 T900 770 T1250 838 T1600 780 V1000H0Z" fill="#0a202d"/><g fill="#fff" opacity=".65"><circle cx="180" cy="170" r="2"/><circle cx="390" cy="260" r="3"/><circle cx="665" cy="150" r="2"/><circle cx="790" cy="345" r="2"/><circle cx="1400" cy="145" r="3"/></g>
+</svg>
